@@ -1,1 +1,1 @@
-pymongo[aws]>=4.20.1,<5
+pymongo[aws]>=4.20.2,<5
